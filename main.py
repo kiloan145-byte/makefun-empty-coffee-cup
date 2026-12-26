@@ -1,24 +1,24 @@
-"""I Live on Priya's Desk Now.
+"""I'm a Pen Holder Now.
 
 A make.fun bounty entry: writes one short text message (1-160 characters)
 to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to /output/entry.txt.
 
-Rebuild gate, from the 26 Dec winner study (bedah pemenang): the scene
-has already happened before the text arrives -- Priya found the cup
-empty at 2:58 and refilled it -- so the punchline is not a threat about
-the future but a relationship that has already changed. The cup has a
-new home on her desk, and the original owner is demoted to a visitor.
-That is deliberately not the old boss-cc threat ("refill me or this
-text returns with your boss copied in"): no deadline, no blackmail,
-just a small, irreversible change of allegiance told after the fact.
+Rebuild after round 1 (1305/1326): the Priya version moved the cup to a
+new desk, but the loss was soft -- "you're just visiting" changed an
+address, not a life. This version makes the change physical and already
+done before the text arrives: at 2:47 Dana put pens in the empty cup, so
+by 3:00 PM it is no longer a cup at all. The owner does not get a warning
+or a deadline; they get demoted to the chipped mug they hate. Second
+character, permanent change, a clear loser, and the final word lands the
+punishment.
 """
 
 import os
 
-# Title: I Live on Priya's Desk Now (104/160 characters).
+# Title: I'm a Pen Holder Now (110/160 characters).
 TEXT = (
-    "3:00 PM: Priya found me empty at 2:58 and refilled me. "
-    "I live on her desk now, and you're just visiting."
+    "3:00 PM: Dana put pens in me at 2:47. I'm a pen holder now, "
+    "and your coffee lives in the chipped mug you hate."
 )
 
 
