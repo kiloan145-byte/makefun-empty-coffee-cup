@@ -15,7 +15,7 @@ punishment.
 
 import os
 
-# Title: I'm a Pen Holder Now (110/160 characters).
+# Title: I'm a Pen Holder Now — entry text is exactly 110 characters (limit 160).
 TEXT = (
     "3:00 PM: Dana put pens in me at 2:47. I'm a pen holder now, "
     "and your coffee lives in the chipped mug you hate."
