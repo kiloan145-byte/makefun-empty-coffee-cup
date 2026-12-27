@@ -1,24 +1,25 @@
-"""I'm a Pen Holder Now.
+"""Custody Battle.
 
 A make.fun bounty entry: writes one short text message (1-160 characters)
 to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to /output/entry.txt.
 
-Rebuild after round 1 (1305/1326): the Priya version moved the cup to a
-new desk, but the loss was soft -- "you're just visiting" changed an
-address, not a life. This version makes the change physical and already
-done before the text arrives: at 2:47 Dana put pens in the empty cup, so
-by 3:00 PM it is no longer a cup at all. The owner does not get a warning
-or a deadline; they get demoted to the chipped mug they hate. Second
-character, permanent change, a clear loser, and the final word lands the
-punishment.
+Rebuild after round 2 (764/1608): the pen-holder version reported a loss
+that had already happened, so Greg had nothing left to do and no reason
+to panic. This version puts the mug back in the fight: empty since noon,
+it begs Greg for a refill right now, and backs the begging with a custody
+threat -- refill me, or Dana gets custody of the good mug and Greg is
+demoted to the chipped mug from HR. Second characters (Greg, Dana, HR),
+a permanent change on the table (custody), a clear loser (Greg, stuck
+with the chipped mug), and the final word is the ultimatum itself:
+Choose.
 """
 
 import os
 
-# Title: I'm a Pen Holder Now — entry text is exactly 110 characters (limit 160).
+# Title: Custody Battle — entry text is exactly 109 characters (limit 160).
 TEXT = (
-    "3:00 PM: Dana put pens in me at 2:47. I'm a pen holder now, "
-    "and your coffee lives in the chipped mug you hate."
+    "3 PM. Empty since noon. Greg, refill me now or Dana gets custody "
+    "and you get the chipped mug from HR. Choose."
 )
 
 

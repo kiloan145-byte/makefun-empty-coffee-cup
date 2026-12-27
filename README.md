@@ -1,4 +1,4 @@
-# I'm a Pen Holder Now
+# Custody Battle
 
 [![make.fun bounty](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/kiloan145-byte/makefun-empty-coffee-cup/rank.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
@@ -7,12 +7,13 @@
 A make.fun bounty entry by @kiloan: one short text message (1–160 characters)
 from an empty coffee cup at 3 PM.
 
-> 3:00 PM: Dana put pens in me at 2:47. I'm a pen holder now, and your coffee lives in the chipped mug you hate.
+> 3 PM. Empty since noon. Greg, refill me now or Dana gets custody and you get the chipped mug from HR. Choose.
 
-Rebuild note: round 1 showed the softer "new desk" version was not enough.
-Here the change is physical and already done — pens went in at 2:47, so by
-3:00 PM the cup has a new job and the owner is demoted to the chipped mug
-they hate. No threat, no deadline: the loss already happened.
+Rebuild note: round 2 (764/1608) showed the pen-holder version reported a
+loss that had already happened, leaving Greg nothing to do. Here the mug
+is begging for a refill and backing it with a custody threat: refill me
+now, or Dana gets custody and Greg is demoted to the chipped mug from HR.
+The final word is the ultimatum itself — Choose.
 
 ## Run
 
