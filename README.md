@@ -1,4 +1,4 @@
-# Custody Battle
+# Please. pls. p.
 
 [![make.fun bounty](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/kiloan145-byte/makefun-empty-coffee-cup/rank.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
@@ -7,13 +7,13 @@
 A make.fun bounty entry by @kiloan: one short text message (1–160 characters)
 from an empty coffee cup at 3 PM.
 
-> 3 PM. Empty since noon. Greg, refill me now or Dana gets custody and you get the chipped mug from HR. Choose.
+> PLEASE refill me. Please. pls. p. That's me at 3 PM, Sam. Without coffee, that's you in the 3:15: asleep.
 
-Rebuild note: round 2 (764/1608) showed the pen-holder version reported a
-loss that had already happened, leaving Greg nothing to do. Here the mug
-is begging for a refill and backing it with a custody threat: refill me
-now, or Dana gets custody and Greg is demoted to the chipped mug from HR.
-The final word is the ultimatum itself — Choose.
+Final rebuild note: the plea performs the premise. The cup starts at full
+strength — PLEASE — then its voice shrinks in real time: Please. pls. p.
+That fading is the cup dying empty at 3 PM, and the mirror flips on Sam:
+without coffee, the same fade is his in fifteen minutes, at 3:15. The
+final word is the state he ends in — asleep.
 
 ## Run
 

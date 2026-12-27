@@ -1,25 +1,26 @@
-"""Custody Battle.
+"""Please. pls. p.
 
 A make.fun bounty entry: writes one short text message (1-160 characters)
 to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to /output/entry.txt.
 
-Rebuild after round 2 (764/1608): the pen-holder version reported a loss
-that had already happened, so Greg had nothing left to do and no reason
-to panic. This version puts the mug back in the fight: empty since noon,
-it begs Greg for a refill right now, and backs the begging with a custody
-threat -- refill me, or Dana gets custody of the good mug and Greg is
-demoted to the chipped mug from HR. Second characters (Greg, Dana, HR),
-a permanent change on the table (custody), a clear loser (Greg, stuck
-with the chipped mug), and the final word is the ultimatum itself:
-Choose.
+Final rebuild: the plea itself performs the premise. The empty cup starts
+at full strength -- PLEASE -- then fades in real time: Please. pls. p.
+Each shrinking word is the cup losing the energy to even beg, exactly
+what an empty coffee cup at 3 PM would sound like as it dies on Sam's
+desk. Then the mirror flips: that fading voice is the cup now, and
+without coffee it will be Sam in fifteen minutes, at 3:15. Second
+character (Sam), a permanent change on the table (the cup's voice
+collapsing, then Sam's), a clear loser (Sam, next to fade), a number
+that becomes an irreversible action (3 PM becomes 3:15), and the final
+word is the state Sam ends in: asleep.
 """
 
 import os
 
-# Title: Custody Battle — entry text is exactly 109 characters (limit 160).
+# Title: Please. pls. p. — entry text is exactly 105/160 characters.
 TEXT = (
-    "3 PM. Empty since noon. Greg, refill me now or Dana gets custody "
-    "and you get the chipped mug from HR. Choose."
+    "PLEASE refill me. Please. pls. p. That's me at 3 PM, Sam. "
+    "Without coffee, that's you in the 3:15: asleep."
 )
 
 
